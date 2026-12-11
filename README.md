@@ -5,7 +5,7 @@ Edited on-device SPECS recordings from Spectopatronum, a mixed-reality story for
 1. [Shadow reveal](media/01-shadow-reveal.gif)
 2. [Light pull](media/02-light-pull.gif)
 3. [Light fight](media/03-light-fight.gif)
-4. [Embrace](media/04-embrace.gif)
+4. [Final farewell](media/04-finale-last-end.gif)
 
 [Light-pull cover frame](media/02-light-pull-cover.jpg) · [Project presentation](https://pavlo-stijn.dev/presentations/spectopatronum/#1)
 
