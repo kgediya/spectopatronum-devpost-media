@@ -1,10 +1,12 @@
-# Spectopatronum · Devpost concept stills
+# Spectopatronum · Devpost media
 
-Four AI-generated illustrations of the interaction flow for Spectopatronum, a mixed-reality story for SPECS Hack Brussels ’26.
+Edited on-device SPECS recordings from Spectopatronum, a mixed-reality story for SPECS Hack Brussels ’26.
 
-1. [Shadow reveal](media/01-shadow-reveal.jpg)
-2. [Light pull](media/02-light-pull.jpg)
-3. [Light fight](media/03-light-fight.jpg)
-4. [Embrace](media/04-embrace.jpg)
+1. [Shadow reveal](media/01-shadow-reveal.gif)
+2. [Light pull](media/02-light-pull.gif)
+3. [Light fight](media/03-light-fight.gif)
+4. [Embrace](media/04-embrace.gif)
 
-[Project presentation](https://pavlo-stijn.dev/presentations/spectopatronum/#1)
+[Light-pull cover frame](media/02-light-pull-cover.jpg) · [Project presentation](https://pavlo-stijn.dev/presentations/spectopatronum/#1)
+
+The earlier AI-generated concept stills are available as JPEGs in `media/`.
